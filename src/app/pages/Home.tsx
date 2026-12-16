@@ -25,7 +25,7 @@ export default function Home() {
   };
 
   const handleWhatsApp = () => {
-    window.open('https://wa.me/529618009942?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20la%20Logia%20Galileo%20Nº%203', '_blank');
+    window.open('https://wa.me/529619176909?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20la%20Logia%20Galileo%20Nº%203', '_blank');
   };
 
   const handleFacebook = () => {
